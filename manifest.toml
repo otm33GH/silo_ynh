@@ -4,8 +4,8 @@ packaging_format = 2
 
 id = "silo"
 name = "Silo S3 Storage"
-description.en = "S3-Compatible Object Storage. Minio fork"
-description.fr = "Stockage S3. Fork de Minio"
+description.en = "S3-Compatible Object Storage. (MinIO fork by PGSTY)"
+description.fr = "Serveur de stockage d'objets compatible S3, hautes performances (dérivé de MinIO par PGSTY)"
 
 version = "RELEASE.2026-12-26T00-00-00Z~ynh1"
 
